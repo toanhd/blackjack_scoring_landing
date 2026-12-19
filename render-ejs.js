@@ -7,6 +7,7 @@ const pages = [
   { template: 'index.ejs', output: 'index.html', data: { title: 'Trang chủ' } },
   { template: 'privacy.ejs', output: 'privacy.html', data: { title: 'Chính sách bảo mật' } },
   { template: 'terms.ejs', output: 'terms.html', data: { title: 'Điều khoản' } },
+  { template: 'delete-account.ejs', output: 'delete-account.html', data: { title: 'Xoá tài khoản' } },
   { template: 'projects.ejs', output: 'projects.html', data: { title: 'Projects' } },
   { template: 'resume.ejs', output: 'resume.html', data: { title: 'Resume' } },
   { template: 'contact.ejs', output: 'contact.html', data: { title: 'Contact' } },
